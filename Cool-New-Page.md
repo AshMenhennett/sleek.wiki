@@ -1,0 +1,1 @@
+Making a cool new page is cool.
